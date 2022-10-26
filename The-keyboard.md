@@ -10,3 +10,22 @@ find [Run Stop], completely of in comparison to C64 emulator like VICE. The reas
 is, a Mega 65 even has an [Esc] key. So some keys are approaching a more modern
 layout.
 
+![xemu-extended-keyboard](https://user-images.githubusercontent.com/67829169/198100394-ea4f68c7-dfeb-4d66-a687-225ebe3a8fce.svg)
+
+[xemu-extended-keyboard.pdf](https://github.com/nobruinfo/xemu-beginner-s-doc/files/9872694/xemu-extended-keyboard.pdf)
+&bull;
+[Download Original](https://user-images.githubusercontent.com/67829169/198100394-ea4f68c7-dfeb-4d66-a687-225ebe3a8fce.svg)
+
+As you might spot quickly with this setup [Stop][Restore] could be done single-handed.
+
+Please be aware this image shows graphics symbols being reached in the orientation
+the [Mega] and [SHIFT] key are positioned on a real Mega 65. On a PC keyboard it is
+crossovered, unfortunately. So, while [Mega][s] gives you the upper right corner of
+a rectangle [SHIFT][S] gives you the heart symbol every new C64 owner must have tried
+first in the eightees.
+
+For the PC styled special character keys the lower symbol is reched without the use of
+modifier keys. The upper symbol shows what you get in conjunction with the [SHIFT] key.
+
+Xemu lets you have two joysticks (one at a time) on the numeric keypad. [Enter] over
+there is used to toggle ports 1, 2 and to off when pressed repeatedly.
