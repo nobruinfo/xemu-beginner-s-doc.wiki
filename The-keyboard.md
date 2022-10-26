@@ -29,3 +29,32 @@ modifier keys. The upper symbol shows what you get in conjunction with the [SHIF
 
 Xemu lets you have two joysticks (one at a time) on the numeric keypad. [Enter] over
 there is used to toggle ports 1, 2 and to off when pressed repeatedly.
+
+Please be aware the emulator on default catches [F9][F10][F11] as shortcuts of its own
+functions. See this explained
+[here](https://github.com/lgblgblgb/xemu/wiki/General-usage#hot-keys). If
+you want those keys to be used by the Mega 65 you need to setup an own keyboard
+mapping by copying keymap-default.cfg into keymap.cfg and then removing the following
+lines:
+
+```
+XEMU-EXIT F9
+XEMU-FULLSCREEN F11
+```
+
+and changing:
+
+```
+F9 Unknown
+F11 Unknown
+```
+
+into:
+
+```
+F9 F9
+F11 F11
+```
+
+Fullscreen and exiting Xemu is still available in the menu you reach
+by right mouse clicking into the emu's main window.
