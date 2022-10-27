@@ -10,11 +10,12 @@ find [Run Stop], completely of in comparison to C64 emulator like VICE. The reas
 is, a Mega 65 even has an [Esc] key. So some keys are approaching a more modern
 layout.
 
-![xemu-extended-keyboard](https://user-images.githubusercontent.com/67829169/198100394-ea4f68c7-dfeb-4d66-a687-225ebe3a8fce.svg)
+![xemu-extended-keyboard](https://user-images.githubusercontent.com/67829169/198284285-8d8aba7f-a524-4b3c-9d4e-6ac7147bf0eb.svg)
 
-[xemu-extended-keyboard.pdf](https://github.com/nobruinfo/xemu-beginner-s-doc/files/9872694/xemu-extended-keyboard.pdf)
+[xemu-extended-keyboard.pdf](https://github.com/nobruinfo/xemu-beginner-s-doc/files/9879385/xemu-extended-keyboard.pdf)
 &bull;
-[Download Original](https://user-images.githubusercontent.com/67829169/198100394-ea4f68c7-dfeb-4d66-a687-225ebe3a8fce.svg)
+[Download Original](https://user-images.githubusercontent.com/67829169/198284285-8d8aba7f-a524-4b3c-9d4e-6ac7147bf0eb.svg)
+
 
 As you might spot quickly with this setup [Stop][Restore] could be done single-handed.
 
