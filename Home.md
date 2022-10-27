@@ -5,3 +5,7 @@ A wiki for beginners. Xemu is an emulator for the real Mega 65 at: https://mega6
 The official doc for Xemu can be found here: https://github.com/lgblgblgb/xemu/wiki
 
 The wiki here could you getting started.
+
+## Contents
+
+* [Keyboard](https://github.com/nobruinfo/xemu-beginner-s-doc/wiki/The-keyboard)
