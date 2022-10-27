@@ -10,3 +10,7 @@ The wiki here could you getting started.
 
 * [Keyboard](https://github.com/nobruinfo/xemu-beginner-s-doc/wiki/The-keyboard)
 * [SD-Card- and settings-location](https://github.com/nobruinfo/xemu-beginner-s-doc/wiki/SD-Card,-settings-location)
+
+If you're all done with this wiki you might want to continue with
+what is same in between a real Mega65 and Xemu by reading
+[this wiki](https://dansanderson.com/mega65/welcome/).
