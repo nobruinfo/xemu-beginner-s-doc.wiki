@@ -9,3 +9,4 @@ The wiki here could you getting started.
 ## Contents
 
 * [Keyboard](https://github.com/nobruinfo/xemu-beginner-s-doc/wiki/The-keyboard)
+* [SD-Card- and settings-location](https://github.com/nobruinfo/xemu-beginner-s-doc/wiki/SD-Card,-settings-location)
