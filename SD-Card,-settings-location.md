@@ -5,12 +5,14 @@ you want to and to backup your SD Card emulation image file.
 
 # How do I find it?
 
-On **Windows** goto File Explorer and copy the following into the address bar:
+![Browse config folder](https://user-images.githubusercontent.com/67829169/198275308-460c3832-95c5-408b-abff-d4f5580797a1.png)
 
-`%appdata%\xemu-lgb\mega65`
+If you already uninstalled it or want to do it by hand.
 
-On **Linux** look into:
-
-`~/.xemu-lgb/`
-
-On **Macintosh**&hellip; I don't have a Mac unfortunately.
+* On **Windows** goto File Explorer and copy the following into the address
+  <br />bar:
+  `%appdata%\xemu-lgb\mega65`
+* On **Linux** look into:<br />
+  `~/.xemu-lgb/`
+* On **Macintosh**:<br />
+  `~/Library/Application\ Support\xemu-lgb/mega65/`
