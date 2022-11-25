@@ -15,4 +15,4 @@ If you already uninstalled it or want to do it by hand.
 * On **Linux** look into:<br />
   `~/.xemu-lgb/`
 * On **Macintosh**:<br />
-  `~/Library/Application\ Support\xemu-lgb/mega65/`
+  `~/Library/Application\ Support/xemu-lgb/mega65/`
